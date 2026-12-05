@@ -1,0 +1,4 @@
+# Normalise line endings
+* text=auto
+*.pkl binary
+*.csv text eol=lf

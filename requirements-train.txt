@@ -1,0 +1,7 @@
+# Extra packages needed to run notebooks/train_and_tune.ipynb
+-r requirements.txt
+optuna
+trackio
+matplotlib
+plotly
+kaleido

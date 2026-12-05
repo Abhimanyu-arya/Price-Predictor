@@ -1,0 +1,6 @@
+streamlit>=1.30
+pandas>=2.0
+numpy>=2.0
+# The pickled model/encoders were saved with scikit-learn 1.6.1 / 1.8.0.
+# Pickles are version-sensitive, so keep this pinned.
+scikit-learn==1.8.0
